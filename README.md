@@ -3,7 +3,7 @@
 
 <h1 align="center">Hi there 👋, I'm Glory</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&width=435&lines=Welcome+to+my+GitHub+profile!;I'm+building+cool+things+with+AI+and+code." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&width=435&lines=Welcome+to+my+GitHub+profile!;I'm+building+cool+things+with+AI." alt="Typing SVG" />
 </p>
 <h3 align="center">A Mechatronics and Computer Science Student passionate about AI, Robotics, and Embedded Systems</h3>
 
