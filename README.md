@@ -62,7 +62,7 @@ class RobinGlory:
 
 - 🎓 I'm currently studying Mechatronics and Computer Science  
 - 🤖 I love working on **robotics**, **embedded systems**, and **AI-based applications**
-- 💻 I also build **web applications** with modern tools  
+- 💻 I have also build **web applications** with modern tools  
 - 🌍 From Myanmar, passionate about building things that make a difference  
 - 📫 Reach me at **[LinkedIn](https://www.linkedin.com/in/koyannaingkyawtint/)** or koyannaingkyawtint@gmail.com
 
@@ -70,6 +70,7 @@ class RobinGlory:
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
+| 🤖 **AI-Driven-Robotic-Head-for-Language-Learning-Assistance**<br>[Repo](https://github.com/robinglory/AI-Driven-Robotic-Head-for-Language-Learning-Assistance) | The AI Driven Robotic Head for Language Learning Assistance (codenamed Lingo) is a combined software + hardware platform that delivers personalized English tutoring through natural conversation, interactive lessons, and human-like robotic expressions. | `Python`, `Faster-Whispher`,`LBPH`, `Piper`, `TinyDB`, `Qwen-3 coder, Dolphin Mistral 24B, GPT-OSS-120B `, `Arduino`, `Tkinter`, `Servo Motors` |
 | 🎨 **Automated Garment Sorting Robot Arm System**<br>[Repo](https://github.com/robinglory/Automated-Garment-Sorting-Robot-Arm-System) | Intelligent robotic system that sorts colored garments using real-time color detection with a 5-DOF servo arm and conveyor automation. | `C++`, `Arduino`, `TCS3200 Sensor`, `Servo Motors` |
 | 🐍 **Learning CS50 Python**<br>[Repo](https://github.com/robinglory/LearningCS50Python) | My personal learning journey through Harvard’s CS50 Python course including exercises, notes, and projects. | `Python`, `CS50` |
 | 💧 **STM32 Multi-Pump Water Dispensing System**<br>[Repo](https://github.com/robinglory/stm32-water-dispense-controller) | Firmware controlling 9 pumps with flow sensors on STM32 for precise, automated liquid dispensing with calibration and emergency stop features. | `C++`, `STM32`, `Embedded` |
