@@ -1,117 +1,122 @@
+<!-- GitHub Profile README — Yan Naing Kyaw Tint (Robin Glory) -->
 
-<!-- GitHub Profile README - Robin -->
+<div align="center">
 
-<h1 align="center">Hi there 👋, I'm Glory</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&width=435&lines=Welcome+to+my+GitHub+profile!;I'm+building+cool+things+with+AI." alt="Typing SVG" />
-</p>
-<h3 align="center">A Mechatronics and Computer Science Student passionate about AI, Robotics, and Embedded Systems</h3>
+# Yan Naing Kyaw Tint (Robin Glory)
 
-<p align="center">
-  <a href="https://wytu.edu.mm" target="_blank">
-    <img alt="WYTU" src="https://img.shields.io/badge/West_Yangon_Tech-University-blue?style=flat-square">
-  </a>
-  <a href="https://www.uopeople.edu" target="_blank">
-    <img alt="UoPeople" src="https://img.shields.io/badge/University_of_the_People-Scholar-success?style=flat-square">
-  </a>
-  <a href="https://github.com/robinglory?tab=repositories" target="_blank">
-    <img alt="Projects" src="https://img.shields.io/badge/Projects-10+-brightgreen?style=flat-square">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=robinglory&label=Profile+Views&color=0e75b6&style=flat-square" alt="robinglory" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=robinglory&show_icons=true&theme=radical" alt="Glory's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=robinglory&layout=compact&theme=radical" alt="Glory's Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=robinglory&theme=radical&margin-w=10&margin-h=10" alt="Glory's GitHub Trophies" />
-</p>
-
----
-
-## 📚 Academic Profile
-
-```python
-class RobinGlory:
-    def __init__(self):
-        self.institutions = [
-            "West Yangon Technological University (Final Year B.E)",
-            "University of the People (Scholarship Recipient, B.Sc)"
-        ]
-        self.research_interests = [
-            "Artificial Intelligence", 
-            "Computer Vision",
-            "Embedded Systems",
-            "Web Technologies",
-            "Machine Learning",
-            "Deep Learning"
-        ]
-        self.skills = {
-            'Languages': ['Python', 'C',  'JavaScript'],
-            'Frameworks': ['Tkinter', 'Bootstrap', 'OpenCV'],
-            'Tools': ['STM32', 'Arduino', 'Git', 'MySQL',]
-        }
-```
-----
-
-## 🧠 About Me
-
-- 🎓 I'm currently studying Mechatronics and Computer Science  
-- 🤖 I love working on **robotics**, **embedded systems**, and **AI-based applications**
-- 💻 I have also build **web applications** with modern tools  
-- 🌍 From Myanmar, passionate about building things that make a difference  
-- 📫 Reach me at **[LinkedIn](https://www.linkedin.com/in/koyannaingkyawtint/)** or koyannaingkyawtint@gmail.com
-
-## 🔥 Featured Projects
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| 🤖 **AI-Driven-Robotic-Head-for-Language-Learning-Assistance**<br>[Repo](https://github.com/robinglory/AI-Driven-Robotic-Head-for-Language-Learning-Assistance) | The AI Driven Robotic Head for Language Learning Assistance (codenamed Lingo) is a combined software + hardware platform that delivers personalized English tutoring through natural conversation, interactive lessons, and human-like robotic expressions. | `Python`, `Faster-Whispher`,`LBPH`, `Piper`, `TinyDB`, `Qwen-3 coder, Dolphin Mistral 24B, GPT-OSS-120B `, `Arduino`, `Tkinter`, `Servo Motors` |
-| 🎨 **Automated Garment Sorting Robot Arm System**<br>[Repo](https://github.com/robinglory/Automated-Garment-Sorting-Robot-Arm-System) | Intelligent robotic system that sorts colored garments using real-time color detection with a 5-DOF servo arm and conveyor automation. | `C++`, `Arduino`, `TCS3200 Sensor`, `Servo Motors` |
-| 🐍 **Learning CS50 Python**<br>[Repo](https://github.com/robinglory/LearningCS50Python) | My personal learning journey through Harvard’s CS50 Python course including exercises, notes, and projects. | `Python`, `CS50` |
-| 💧 **STM32 Multi-Pump Water Dispensing System**<br>[Repo](https://github.com/robinglory/stm32-water-dispense-controller) | Firmware controlling 9 pumps with flow sensors on STM32 for precise, automated liquid dispensing with calibration and emergency stop features. | `C++`, `STM32`, `Embedded` |
-| 🖥️ **Color Dispensing Control Panel (Python GUI)**<br>[Repo](https://github.com/robinglory/PythonGUI_STM32_WaterDispensing) | Python Tkinter GUI for paint color dispensing management integrated with STM32 firmware and MySQL backend for stock & BOM handling. | `Python`, `Tkinter`, `MySQL`, `Serial Communication` |
-| 🤖 **AI for Everyone - Learning Journey**<br>[Repo](https://github.com/robinglory/AI_for_Everyone) | Repository for Paul McWhorter’s AI for Everyone course projects, covering OpenCV, gesture recognition, license plate detection, and sign language recognition. | `Python`, `OpenCV`, `Machine Learning` |
-
----
-
-## 🌐 Web Development Projects (Secondary Priority)
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| 🌐 **Portfolio Website**<br>[Repo](https://github.com/robinglory/Portfolio) | Simple personal portfolio site showcasing my skills and projects. | `HTML`, `CSS`, `JavaScript` |
-| 🖥️ **Student Management System** | A PHP and MySQL-based system for managing student records (coming soon). | `PHP`, `MySQL` |
-| 📝 **Blog Platform** | A blogging engine built with Django (planned). | `Python`, `Django` |
-| 🎮 **Quiz App** | Flask-based quiz application with SQLite backend and Bootstrap frontend. | `Python`, `Flask`, `SQLite`, `Bootstrap` |
-| 💬 **Real-Time Chat App** | Node.js and Socket.IO real-time chat application (work in progress). | `Node.js`, `Socket.IO` |
----
-
-## 🤩 Tools & Technologies
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1000&color=D4B05C&center=true&vCenter=true&width=640&lines=Incoming+MEXT+Research+Scholar+%40+Kyoto+University+(HRI+Lab);Human-Robot+Interaction+%7C+Edge+AI+%7C+Embedded+Systems;2025+Honda+Y-E-S+Awardee+%7C+DIFCON+2026+First-Author" alt="Typing SVG" />
+</a>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,arduino,html,css,js,mysql,git,linux,vscode&theme=dark" />
+  Mechatronics &amp; Computer Science Engineer building local-first Edge AI, autonomous robotics, and open-source educational infrastructure.
 </p>
 
----
-
-## 🌍 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/robinglory">
-    <img src="https://img.shields.io/badge/GitHub-robinglory-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+<p>
+  <a href="https://www.i.kyoto-u.ac.jp/en/" target="_blank">
+    <img alt="Kyoto University" src="https://img.shields.io/badge/Kyoto_University-HRI_Lab_(2027)-1C1917?style=flat-square&labelColor=D4B05C&color=1C1917" />
   </a>
-  <a href="https://www.linkedin.com/in/koyannaingkyawtint/">
-    <img src="https://img.shields.io/badge/LinkedIn-robin%20glory-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  <a href="https://robinglory.github.io/myanmar-mext-2027-roadmap/" target="_blank">
+    <img alt="MEXT 2027" src="https://img.shields.io/badge/MEXT_Scholar-2027-1C1917?style=flat-square&labelColor=2F6F5E&color=1C1917" />
+  </a>
+  <a href="https://robinglory.github.io/myanmar-honda-yes-award-roadmap/" target="_blank">
+    <img alt="Honda Y-E-S" src="https://img.shields.io/badge/Honda_Y--E--S-Awardee-1C1917?style=flat-square&labelColor=B8933F&color=1C1917" />
+  </a>
+  <a href="https://www.linkedin.com/in/koyannaingkyawtint/" target="_blank">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:koyannaingkyawtint@gmail.com">
-    <img src="https://img.shields.io/badge/Email-koyannaingkyawtint@gmail.com-D14836?style=for-the-badge&logo=gmail" alt="Email"/>
+    <img alt="Email" src="https://img.shields.io/badge/Email-Contact-30363D?style=flat-square&logo=gmail&logoColor=D4B05C" />
   </a>
+</p>
+
+</div>
+
+---
+
+### Engineer & Researcher Profile
+
+```python
+class YanNaingKyawTint:
+    def __init__(self):
+        self.handle = "Robin Glory (@robinglory)"
+        self.academic_path = [
+            "Graduate School of Informatics (HRI Lab), Kyoto University — Incoming MEXT Research Student (2027)",
+            "B.E. in Mechatronics Engineering, West Yangon Technological University (CGPA: 4.58)",
+            "B.Sc. in Computer Science, University of the People (CGPA: 4.61)"
+        ]
+        self.research_focus = [
+            "Human-Robot Interaction (HRI) & Multimodal Social Robotics",
+            "Edge AI & Quantized On-Device Inference (Raspberry Pi / Jetson)",
+            "Computer Vision & Embedded Control Systems (STM32 / ROS)"
+        ]
+        self.honors = [
+            "2027 MEXT Embassy-Recommended Research Scholarship (First Screening Winner)",
+            "2025 Honda Y-E-S (Young Engineer and Scientist) Award Winner",
+            "First-Author & Presenter — DIFCON 2026 International Conference (Malaysia)",
+            "1st Prize — HackAtom 2024 (ROSATOM Engineering Hackathon)"
+        ]
+```
+
+---
+
+### Open-Source Scholarship & Education Portals
+
+Static, SEO-indexed web portals built to democratize verified application roadmaps and statistical selection analytics for Myanmar engineering students.
+
+| Portal | Live Website | Repository | Focus |
+| :--- | :--- | :--- | :--- |
+| **MEXT 2027 Research Roadmap** | [robinglory.github.io/myanmar-mext-2027-roadmap](https://robinglory.github.io/myanmar-mext-2027-roadmap/) | [`myanmar-mext-2027-roadmap`](https://github.com/robinglory/myanmar-mext-2027-roadmap) | Step 0–5 Embassy screening guidebooks, LOA portal, city living-cost planner, and selection funnel analytics. |
+| **Honda Y-E-S Award Roadmap** | [robinglory.github.io/myanmar-honda-yes-award-roadmap](https://robinglory.github.io/myanmar-honda-yes-award-roadmap/) | [`myanmar-honda-yes-award-roadmap`](https://github.com/robinglory/myanmar-honda-yes-award-roadmap) | University selection strategy, 2-hour essay frameworks, final interview drills, and Y-E-S Plus Japan pathways. |
+
+---
+
+### Flagship Engineering & Research Projects
+
+| System | Repository | Architecture & Technical Highlights |
+| :--- | :--- | :--- |
+| **Lingo — AI-Driven Robotic Head** | [`AI-Driven-Robotic-Head-for-Language-Learning-Assistance`](https://github.com/robinglory/AI-Driven-Robotic-Head-for-Language-Learning-Assistance) | Undergraduate thesis (97/100) & DIFCON 2026 conference paper. Local-first conversational tutoring robot integrating `Faster-Whisper`, `Piper TTS`, `LBPH` face recognition, quantized LLMs, `TinyDB`, and `Arduino` multi-DOF facial actuation. |
+| **STM32 Multi-Pump Dispensing Firmware** | [`stm32-water-dispense-controller`](https://github.com/robinglory/stm32-water-dispense-controller) | Real-time embedded `C++` firmware orchestrating 9 precision pumps with flow-sensor feedback loops, automated calibration routines, and hardware safety interlocks. |
+| **Industrial Color Dispensing Control GUI** | [`PythonGUI_STM32_WaterDispensing`](https://github.com/robinglory/PythonGUI_STM32_WaterDispensing) | Desktop operator console built with `Python`, `Tkinter`, and `MySQL`, interfacing over serial UART with STM32 controllers for automated BOM calculation and inventory tracking. |
+| **Automated 5-DOF Garment Sorting Arm** | [`Automated-Garment-Sorting-Robot-Arm-System`](https://github.com/robinglory/Automated-Garment-Sorting-Robot-Arm-System) | Conveyor-integrated robotic sorting cell combining `TCS3200` optical color sensing with inverse-kinematic `Arduino` servo actuation. |
+| **Computer Vision & Applied AI Suite** | [`AI_for_Everyone`](https://github.com/robinglory/AI_for_Everyone) | Modular machine vision pipelines implemented in `Python` and `OpenCV`, covering real-time hand-gesture control, sign-language classification, and license plate recognition. |
+
+---
+
+### Technical Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,html,css,linux,raspberrypi,arduino,opencv,pytorch,mysql,git,github,vscode&theme=dark" alt="Technical Stack" />
 </p>
 
 ---
 
-<p align="center">Made with ❤️ by Glory | Powered by dreams & code.</p>
+### GitHub Analytics & Engineering Activity
+
+<div align="center">
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=robinglory&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=d4b05c&text_color=c9d1d9&icon_color=58a6ff&hide_rank=false" alt="GitHub Stats" height="165" />
+  <img src="https://streak-stats.demolab.com?user=robinglory&background=0d1117&border=30363d&stroke=30363d&ring=d4b05c&fire=d4b05c&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=d4b05c&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" height="165" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=robinglory&layout=compact&bg_color=0d1117&border_color=30363d&title_color=d4b05c&text_color=c9d1d9&langs_count=6" alt="Top Languages" height="155" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=robinglory&theme=github_dark&utcOffset=6.5" alt="Productive Time (UTC+6:30)" height="155" />
+</p>
+
+<p>
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Calendar" width="96%" />
+</p>
+
+<p>
+  <img src="./profile-3d-contrib/snake-dark.svg" alt="Contribution Snake" width="96%" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Yan Naing Kyaw Tint &middot; Yangon &rarr; Kyoto &middot; Built for open engineering &amp; shared knowledge.</sub>
+</div>
