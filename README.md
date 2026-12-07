@@ -98,27 +98,15 @@ Static, SEO-indexed web portals built to democratize verified application roadma
 <p>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=robinglory&theme=transparent" alt="GitHub Stats" height="165" />
   <img src="https://streak-stats.demolab.com?user=robinglory&background=00000000&border=30363d&stroke=30363d&ring=d4b05c&fire=d4b05c&currStreakNum=d4b05c&sideNums=8b949e&currStreakLabel=d4b05c&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" height="165" />
-</p>
-
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=robinglory&theme=transparent" alt="Top Languages" height="165" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=robinglory&theme=transparent&utcOffset=6.5" alt="Productive Time (UTC+6:30)" height="165" />
 </p>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
-    <img alt="3D Contribution Calendar" src="./profile-3d-contrib/profile-green.svg" width="96%" />
-  </picture>
+  <img src="./profile-3d-contrib/profile-green.svg" alt="3D Contribution Calendar" width="96%" />
 </p>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/snake-light.svg" />
-    <img alt="Contribution Snake" src="./profile-3d-contrib/snake-light.svg" width="96%" />
-  </picture>
+  <img src="./profile-3d-contrib/snake-light.svg" alt="Contribution Snake" width="96%" />
 </p>
 
 </div>
